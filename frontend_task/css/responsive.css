@@ -1,0 +1,67 @@
+/* ==========================================
+   RESPONSIVE LAYOUT BREAKPOINTS
+   ========================================== */
+
+/* Tablet Optimization (< 1024px) */
+@media (max-width: 1024px) {
+  .features-grid, .pricing-grid, .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pricing-card.recommended {
+    transform: none;
+  }
+  .hero-content h1 {
+    font-size: 2.75rem;
+  }
+}
+
+/* Mobile Infrastructure Setup (< 768px) */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 70px;
+    left: -100%;
+    flex-direction: column;
+    background-color: var(--bg-primary);
+    width: 100%;
+    height: calc(100vh - 70px);
+    padding: 40px 24px;
+    gap: 24px;
+    transition: left var(--transition-speed);
+    border-top: 1px solid var(--border-color);
+    align-items: flex-start;
+  }
+
+  .nav-menu.active {
+    left: 0;
+  }
+
+  .hero-grid, .features-grid, .pricing-grid, .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 60px 0 40px 0;
+  }
+
+  .hero-grid {
+    text-align: center;
+    gap: 32px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-content h1 {
+    font-size: 2.25rem;
+  }
+
+  .contact-wrapper {
+    padding: 24px;
+  }
+}

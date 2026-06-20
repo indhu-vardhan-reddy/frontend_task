@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow - Optimize Your Workflow</title>
+  <meta name="description" content="TaskFlow helps teams manage projects, track time, and collaborate seamlessly in real-time.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container navbar">
+      <a href="#" class="logo" aria-label="TaskFlow Home">
+        <i class="fa-solid fa-layer-group" aria-hidden="true"></i> TaskFlow
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark/Light Mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button class="hamburger" id="menuToggle" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="navMenu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Manage projects with zero friction</h1>
+          <p>Coordinate tasks, track dependencies, and scale workflows globally all inside a beautiful, rapid-fire workspace environment built for modern engineering teams.</p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Get Started Free</a>
+            <a href="#features" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <svg class="hero-img" viewBox="0 0 500 350" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="TaskFlow application preview mockup">
+            <rect width="500" height="350" rx="12" fill="#2563eb" fill-opacity="0.1"/>
+            <rect x="25" y="25" width="450" height="300" rx="8" fill="var(--bg-card)" stroke="var(--border-color)" stroke-width="2"/>
+            <rect x="45" y="45" width="120" height="20" rx="4" fill="var(--accent-light)"/>
+            <circle cx="435" cy="55" r="10" fill="var(--text-secondary)" opacity="0.3"/>
+            <rect x="45" y="95" width="195" height="90" rx="6" fill="var(--bg-secondary)" stroke="var(--border-color)"/>
+            <rect x="260" y="95" width="195" height="90" rx="6" fill="var(--bg-secondary)" stroke="var(--border-color)"/>
+            <rect x="45" y="205" width="410" height="95" rx="6" fill="var(--bg-secondary)" stroke="var(--border-color)"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Everything you need to ship faster</h2>
+        <p class="section-subtitle">Ditch fragmented tool systems. Enjoy integrated features optimized entirely for collaborative output.</p>
+        
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+            <h3>Lightning Performance</h3>
+            <p>Real-time instant synchronization engine ensures conflicts are solved asynchronously before they slow you down.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+            <h3>Advanced Analytics</h3>
+            <p>Track delivery metrics, execution blockers, velocity analytics graphs dynamically configured daily.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+            <h3>Enterprise Security</h3>
+            <p>Bank-grade data isolation protocols, explicit SOC2 compliance parameters fully verified by default.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-arrows-spin" aria-hidden="true"></i></div>
+            <h3>Automated Workflows</h3>
+            <p>Set trigger events across third-party environments instantly utilizing simplified macro setup screens.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+            <h3>Team Workspaces</h3>
+            <p>Segment isolated developer hubs matching contextual organizational structures beautifully.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
+            <h3>Native Mobility</h3>
+            <p>Keep continuous delivery oversight intact everywhere via high-fidelity responsive layout support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <h2 class="section-title">Flexible pricing models tailored to you</h2>
+        <p class="section-subtitle">Scale your plans dynamically as resource allocations, scope requirements, or personnel configurations fluctuate.</p>
+        
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Starter</h3>
+              <p>Ideal for solo developers.</p>
+              <div class="price">$0<span>/mo</span></div>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Up to 3 Projects</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Basic Metrics</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Community Support</li>
+            </ul>
+            <button class="btn btn-outline">Get Started</button>
+          </div>
+          
+          <div class="pricing-card recommended">
+            <span class="badge">Recommended</span>
+            <div class="pricing-header">
+              <h3>Professional</h3>
+              <p>Perfect for expanding operations.</p>
+              <div class="price">$29<span>/mo</span></div>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Unlimited Projects</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Advanced Velocity tracking</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> 24/7 Priority Support</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Third-party Webhooks</li>
+            </ul>
+            <button class="btn btn-primary">Upgrade Now</button>
+          </div>
+          
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Enterprise</h3>
+              <p>Engineered for global institutions.</p>
+              <div class="price">$99<span>/mo</span></div>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dedicated Host Environments</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Customizable Audit Logs</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dedicated Account Director</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Custom SLA Agreement</li>
+            </ul>
+            <button class="btn btn-outline">Contact Corporate</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="blog">
+      <div class="container">
+        <h2 class="section-title">Insights from our Engineering Desk</h2>
+        <p class="section-subtitle">Stay educated with architectural principles and updates directly from our product development crew.</p>
+        
+        <div class="blog-grid" id="blogGrid">
+          <div class="loading-skeleton">
+            <div class="skeleton-box"></div>
+            <p>Fetching latest technical dispatches...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Initiate a dialogue with product teams</h2>
+        <p class="section-subtitle">Have feature suggestions or setup constraints? Send a note to receive localized engineering assistance.</p>
+        
+        <div class="contact-wrapper">
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" class="form-control" placeholder="Jane Doe" required>
+              <span class="error-text" id="nameError" aria-live="polite">Name is a required field.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" class="form-control" placeholder="jane@company.com" required>
+              <span class="error-text" id="emailError" aria-live="polite">Please input a structurally complete email format string.</span>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Detailed message description</label>
+              <textarea id="message" class="form-control" rows="5" placeholder="Let us know how we can help your project team..." required></textarea>
+              <span class="error-text" id="messageError" aria-live="polite">Message window criteria cannot remain empty.</span>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Transmit Message Vector</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 TaskFlow Systems Inc. All human-centric rights reserved universally.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
